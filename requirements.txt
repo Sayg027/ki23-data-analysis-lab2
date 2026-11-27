@@ -1,0 +1,10 @@
+# Пакети, потрібні для лабораторної №2.
+# Установити в СВОЄ оточення (те саме, яким запускається ноутбук):
+#     python -m pip install -r requirements.txt
+#
+# Якщо у вас PyCharm і він каже «No module named matplotlib» — ви ставите пакети
+# одним Python, а запускаєте іншим. Перевірте File → Settings → Project →
+# Python Interpreter: саме цей інтерпретатор має побачити ці пакети.
+pandas
+numpy
+matplotlib>=3.6
